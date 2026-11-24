@@ -1,0 +1,120 @@
+<?xml version="1.0"?>
+<!-- FOP 2.10 configuration for the "system fonts" run: the generic and base-14 sans / serif / mono families are mapped
+     to the Windows TrueType fonts Arial, Times New Roman and Courier New (embedded as subsets), i.e. the same fonts
+     the Facturely engine uses for these families. Symbol and ZapfDingbats stay base-14. -->
+<fop version="1.0">
+  <renderers>
+    <renderer mime="application/pdf">
+      <fonts>
+        <font kerning="yes" embed-url="file:///C:/Windows/Fonts/arial.ttf">
+          <font-triplet name="Helvetica" style="normal" weight="normal"/>
+          <font-triplet name="Arial" style="normal" weight="normal"/>
+          <font-triplet name="sans-serif" style="normal" weight="normal"/>
+          <font-triplet name="SansSerif" style="normal" weight="normal"/>
+        </font>
+        <font kerning="yes" embed-url="file:///C:/Windows/Fonts/arialbd.ttf">
+          <font-triplet name="Helvetica" style="normal" weight="bold"/>
+          <font-triplet name="Arial" style="normal" weight="bold"/>
+          <font-triplet name="sans-serif" style="normal" weight="bold"/>
+          <font-triplet name="SansSerif" style="normal" weight="bold"/>
+        </font>
+        <font kerning="yes" embed-url="file:///C:/Windows/Fonts/ariali.ttf">
+          <font-triplet name="Helvetica" style="italic" weight="normal"/>
+          <font-triplet name="Helvetica" style="oblique" weight="normal"/>
+          <font-triplet name="Arial" style="italic" weight="normal"/>
+          <font-triplet name="Arial" style="oblique" weight="normal"/>
+          <font-triplet name="sans-serif" style="italic" weight="normal"/>
+          <font-triplet name="sans-serif" style="oblique" weight="normal"/>
+          <font-triplet name="SansSerif" style="italic" weight="normal"/>
+          <font-triplet name="SansSerif" style="oblique" weight="normal"/>
+        </font>
+        <font kerning="yes" embed-url="file:///C:/Windows/Fonts/arialbi.ttf">
+          <font-triplet name="Helvetica" style="italic" weight="bold"/>
+          <font-triplet name="Helvetica" style="oblique" weight="bold"/>
+          <font-triplet name="Arial" style="italic" weight="bold"/>
+          <font-triplet name="Arial" style="oblique" weight="bold"/>
+          <font-triplet name="sans-serif" style="italic" weight="bold"/>
+          <font-triplet name="sans-serif" style="oblique" weight="bold"/>
+          <font-triplet name="SansSerif" style="italic" weight="bold"/>
+          <font-triplet name="SansSerif" style="oblique" weight="bold"/>
+        </font>
+        <font kerning="yes" embed-url="file:///C:/Windows/Fonts/times.ttf">
+          <font-triplet name="Times" style="normal" weight="normal"/>
+          <font-triplet name="Times Roman" style="normal" weight="normal"/>
+          <font-triplet name="Times-Roman" style="normal" weight="normal"/>
+          <font-triplet name="Times New Roman" style="normal" weight="normal"/>
+          <font-triplet name="serif" style="normal" weight="normal"/>
+          <font-triplet name="any" style="normal" weight="normal"/>
+        </font>
+        <font kerning="yes" embed-url="file:///C:/Windows/Fonts/timesbd.ttf">
+          <font-triplet name="Times" style="normal" weight="bold"/>
+          <font-triplet name="Times Roman" style="normal" weight="bold"/>
+          <font-triplet name="Times-Roman" style="normal" weight="bold"/>
+          <font-triplet name="Times New Roman" style="normal" weight="bold"/>
+          <font-triplet name="serif" style="normal" weight="bold"/>
+          <font-triplet name="any" style="normal" weight="bold"/>
+        </font>
+        <font kerning="yes" embed-url="file:///C:/Windows/Fonts/timesi.ttf">
+          <font-triplet name="Times" style="italic" weight="normal"/>
+          <font-triplet name="Times" style="oblique" weight="normal"/>
+          <font-triplet name="Times Roman" style="italic" weight="normal"/>
+          <font-triplet name="Times Roman" style="oblique" weight="normal"/>
+          <font-triplet name="Times-Roman" style="italic" weight="normal"/>
+          <font-triplet name="Times-Roman" style="oblique" weight="normal"/>
+          <font-triplet name="Times New Roman" style="italic" weight="normal"/>
+          <font-triplet name="Times New Roman" style="oblique" weight="normal"/>
+          <font-triplet name="serif" style="italic" weight="normal"/>
+          <font-triplet name="serif" style="oblique" weight="normal"/>
+          <font-triplet name="any" style="italic" weight="normal"/>
+          <font-triplet name="any" style="oblique" weight="normal"/>
+        </font>
+        <font kerning="yes" embed-url="file:///C:/Windows/Fonts/timesbi.ttf">
+          <font-triplet name="Times" style="italic" weight="bold"/>
+          <font-triplet name="Times" style="oblique" weight="bold"/>
+          <font-triplet name="Times Roman" style="italic" weight="bold"/>
+          <font-triplet name="Times Roman" style="oblique" weight="bold"/>
+          <font-triplet name="Times-Roman" style="italic" weight="bold"/>
+          <font-triplet name="Times-Roman" style="oblique" weight="bold"/>
+          <font-triplet name="Times New Roman" style="italic" weight="bold"/>
+          <font-triplet name="Times New Roman" style="oblique" weight="bold"/>
+          <font-triplet name="serif" style="italic" weight="bold"/>
+          <font-triplet name="serif" style="oblique" weight="bold"/>
+          <font-triplet name="any" style="italic" weight="bold"/>
+          <font-triplet name="any" style="oblique" weight="bold"/>
+        </font>
+        <font kerning="yes" embed-url="file:///C:/Windows/Fonts/cour.ttf">
+          <font-triplet name="Courier" style="normal" weight="normal"/>
+          <font-triplet name="Courier New" style="normal" weight="normal"/>
+          <font-triplet name="monospace" style="normal" weight="normal"/>
+          <font-triplet name="Monospaced" style="normal" weight="normal"/>
+        </font>
+        <font kerning="yes" embed-url="file:///C:/Windows/Fonts/courbd.ttf">
+          <font-triplet name="Courier" style="normal" weight="bold"/>
+          <font-triplet name="Courier New" style="normal" weight="bold"/>
+          <font-triplet name="monospace" style="normal" weight="bold"/>
+          <font-triplet name="Monospaced" style="normal" weight="bold"/>
+        </font>
+        <font kerning="yes" embed-url="file:///C:/Windows/Fonts/couri.ttf">
+          <font-triplet name="Courier" style="italic" weight="normal"/>
+          <font-triplet name="Courier" style="oblique" weight="normal"/>
+          <font-triplet name="Courier New" style="italic" weight="normal"/>
+          <font-triplet name="Courier New" style="oblique" weight="normal"/>
+          <font-triplet name="monospace" style="italic" weight="normal"/>
+          <font-triplet name="monospace" style="oblique" weight="normal"/>
+          <font-triplet name="Monospaced" style="italic" weight="normal"/>
+          <font-triplet name="Monospaced" style="oblique" weight="normal"/>
+        </font>
+        <font kerning="yes" embed-url="file:///C:/Windows/Fonts/courbi.ttf">
+          <font-triplet name="Courier" style="italic" weight="bold"/>
+          <font-triplet name="Courier" style="oblique" weight="bold"/>
+          <font-triplet name="Courier New" style="italic" weight="bold"/>
+          <font-triplet name="Courier New" style="oblique" weight="bold"/>
+          <font-triplet name="monospace" style="italic" weight="bold"/>
+          <font-triplet name="monospace" style="oblique" weight="bold"/>
+          <font-triplet name="Monospaced" style="italic" weight="bold"/>
+          <font-triplet name="Monospaced" style="oblique" weight="bold"/>
+        </font>
+      </fonts>
+    </renderer>
+  </renderers>
+</fop>

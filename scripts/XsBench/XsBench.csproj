@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Warm benchmark harness for Facturely.XmlServer. The library DLL is referenced by path, so the same harness runs against the
+       released package DLL and against a build from source:
+         dotnet build -c Release -f net10.0 -p:XsDll=<folder>\Facturely.XmlServer.dll -o <out> -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ServerGarbageCollection>false</ServerGarbageCollection>
+    <TieredPGO>true</TieredPGO>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Facturely.XmlServer">
+      <HintPath>$(XsDll)</HintPath>
+    </Reference>
+    <!-- the dependencies of the Facturely.XmlServer package -->
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="8.0.1" />
+    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="8.0.2" />
+    <PackageReference Include="System.Security.Cryptography.Xml" Version="8.0.5" />
+  </ItemGroup>
+</Project>

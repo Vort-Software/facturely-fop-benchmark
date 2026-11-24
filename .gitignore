@@ -1,0 +1,11 @@
+# Apache FOP download, harness builds and benchmark outputs (created by the scripts)
+downloads/
+work/
+bin/
+obj/
+*.class
+*.pdf
+*.zip
+*.sha512
+*.log
+__pycache__/
