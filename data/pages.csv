@@ -1,57 +1,57 @@
 engine,pdf,pages,bytes,embedded_fonts,non_embedded_fonts,fonts (*=embedded)
-fop-default,advanced_barcode.pdf,2,7170,0,4,/Courier /Helvetica /Helvetica-Bold /Times-Roman
-fop-default,advanced_bleed-and-crop-marks.pdf,1,7186,0,2,/Helvetica /Helvetica-Bold
-fop-default,advanced_giro.pdf,2,14202,0,2,/Helvetica /Helvetica-Bold
-fop-default,advanced_rounded-corners.pdf,3,10433,0,3,/Helvetica /Helvetica-Bold /Helvetica-Oblique
-fop-default,basic_alignment.pdf,1,6475,0,2,/Helvetica /Helvetica-Bold
-fop-default,basic_blockcontainer.pdf,2,7196,0,2,/Helvetica /Helvetica-Bold
-fop-default,basic_border.pdf,1,6720,0,2,/Helvetica /Helvetica-Bold
-fop-default,basic_bordershorthand.pdf,1,6362,0,2,/Helvetica /Times-Roman
-fop-default,basic_character.pdf,1,6537,0,1,/Helvetica
-fop-default,basic_corresprop.pdf,2,7501,0,3,/Helvetica /Times-Bold /Times-Roman
-fop-default,basic_extensive.pdf,7,11301,0,2,/Courier /Helvetica
-fop-default,basic_fonts.pdf,1,8903,0,5,/Courier /Helvetica /Symbol /Times-Roman /ZapfDingbats
-fop-default,basic_hyphen.pdf,6,20413,0,3,/Helvetica /Helvetica-Bold /Helvetica-Oblique
-fop-default,basic_images.pdf,5,61922,0,2,/Times-Bold /Times-Roman
-fop-default,basic_inhprop.pdf,1,7426,0,4,/Helvetica /Helvetica-Bold /Helvetica-Oblique /Times-Roman
-fop-default,basic_instream.pdf,1,6096,0,1,/Helvetica
-fop-default,basic_leader.pdf,3,13963,0,3,/Helvetica /Helvetica-Bold /Helvetica-Oblique
-fop-default,basic_link.pdf,2,9615,0,2,/Helvetica /Times-Roman
-fop-default,basic_list.pdf,13,28931,0,3,/Courier /Helvetica /Symbol
-fop-default,basic_newlinktest.pdf,2,11230,0,4,/Helvetica /Times-Bold /Times-Italic /Times-Roman
-fop-default,basic_normal.pdf,1,6318,0,2,/Helvetica /Times-Roman
-fop-default,basic_normalex.pdf,1,6291,0,2,/Helvetica /Times-Roman
-fop-default,basic_pdfoutline.pdf,10,33357,0,6,/Courier /Helvetica /Helvetica-Bold /Symbol /Times-Italic /Times-Roman
-fop-default,basic_readme.pdf,10,30842,0,6,/Courier /Helvetica /Helvetica-Bold /Symbol /Times-Italic /Times-Roman
-fop-default,basic_simple.pdf,1,5702,0,1,/Helvetica
-fop-default,basic_table.pdf,7,11340,0,1,/Helvetica
-fop-default,basic_tableunits.pdf,2,8187,0,1,/Helvetica
-fop-default,basic_textdeko.pdf,1,6983,0,3,/Courier /Helvetica /Times-Roman
-fop-default,footnotes_columns.pdf,2,7547,0,2,/Helvetica /Helvetica-Bold
-fop-default,footnotes_simple.pdf,4,7887,0,2,/Helvetica /Helvetica-Bold
-fop-default,keeps_and_breaks_columnlevel1.pdf,6,14447,0,3,/Helvetica /Helvetica-Bold /Helvetica-Oblique
-fop-default,keeps_and_breaks_pagelevel1.pdf,3,8736,0,1,/Helvetica
-fop-default,keeps_and_breaks_pagelevel2.pdf,9,15337,0,3,/Helvetica /Helvetica-Bold /Helvetica-Oblique
-fop-default,keeps_and_breaks_pagelevel3.pdf,9,14962,0,2,/Helvetica /Helvetica-Oblique
-fop-default,keeps_and_breaks_pagelevel4.pdf,9,15880,0,2,/Helvetica /Helvetica-Oblique
-fop-default,markers_hide.pdf,6,9019,0,2,/Helvetica /Times-Roman
-fop-default,pagination_allregions.pdf,1,7164,0,2,/Helvetica /Times-Roman
-fop-default,pagination_basic2.pdf,1,6955,0,2,/Helvetica /Times-Roman
-fop-default,pagination_franklin_2pageseqs.pdf,18,39890,0,3,/Helvetica /Times-Italic /Times-Roman
-fop-default,pagination_franklin_alt.pdf,17,39906,0,3,/Helvetica /Times-Italic /Times-Roman
-fop-default,pagination_franklin_rep.pdf,17,39904,0,3,/Helvetica /Times-Italic /Times-Roman
-fop-default,region_body_simplecol.pdf,1,5894,0,1,/Helvetica
-fop-default,region_body_simplecol2.pdf,2,7896,0,1,/Helvetica
-fop-default,region_body_simplecol3.pdf,2,6864,0,1,/Helvetica
-fop-default,region_body_simplecol4.pdf,2,7458,0,1,/Helvetica
-fop-default,svg_embedding.pdf,2,50379,0,2,/Helvetica /Helvetica-Bold
-fop-default,tables_background.pdf,2,9861,0,1,/Helvetica
-fop-default,tables_borders.pdf,4,13893,0,1,/Helvetica
-fop-default,tables_break.pdf,6,9126,0,1,/Helvetica
-fop-default,tables_headfoot.pdf,4,10280,0,2,/Helvetica /Helvetica-Bold
-fop-default,tables_keep.pdf,4,8124,0,1,/Helvetica
-fop-default,tables_omit.pdf,5,9522,0,2,/Helvetica /Helvetica-Bold
-fop-default,tables_space.pdf,1,7168,0,1,/Helvetica
+fop,advanced_barcode.pdf,2,7170,0,4,/Courier /Helvetica /Helvetica-Bold /Times-Roman
+fop,advanced_bleed-and-crop-marks.pdf,1,7186,0,2,/Helvetica /Helvetica-Bold
+fop,advanced_giro.pdf,2,14202,0,2,/Helvetica /Helvetica-Bold
+fop,advanced_rounded-corners.pdf,3,10433,0,3,/Helvetica /Helvetica-Bold /Helvetica-Oblique
+fop,basic_alignment.pdf,1,6475,0,2,/Helvetica /Helvetica-Bold
+fop,basic_blockcontainer.pdf,2,7196,0,2,/Helvetica /Helvetica-Bold
+fop,basic_border.pdf,1,6720,0,2,/Helvetica /Helvetica-Bold
+fop,basic_bordershorthand.pdf,1,6362,0,2,/Helvetica /Times-Roman
+fop,basic_character.pdf,1,6537,0,1,/Helvetica
+fop,basic_corresprop.pdf,2,7501,0,3,/Helvetica /Times-Bold /Times-Roman
+fop,basic_extensive.pdf,7,11301,0,2,/Courier /Helvetica
+fop,basic_fonts.pdf,1,8903,0,5,/Courier /Helvetica /Symbol /Times-Roman /ZapfDingbats
+fop,basic_hyphen.pdf,6,20413,0,3,/Helvetica /Helvetica-Bold /Helvetica-Oblique
+fop,basic_images.pdf,5,61922,0,2,/Times-Bold /Times-Roman
+fop,basic_inhprop.pdf,1,7426,0,4,/Helvetica /Helvetica-Bold /Helvetica-Oblique /Times-Roman
+fop,basic_instream.pdf,1,6096,0,1,/Helvetica
+fop,basic_leader.pdf,3,13963,0,3,/Helvetica /Helvetica-Bold /Helvetica-Oblique
+fop,basic_link.pdf,2,9615,0,2,/Helvetica /Times-Roman
+fop,basic_list.pdf,13,28931,0,3,/Courier /Helvetica /Symbol
+fop,basic_newlinktest.pdf,2,11230,0,4,/Helvetica /Times-Bold /Times-Italic /Times-Roman
+fop,basic_normal.pdf,1,6318,0,2,/Helvetica /Times-Roman
+fop,basic_normalex.pdf,1,6291,0,2,/Helvetica /Times-Roman
+fop,basic_pdfoutline.pdf,10,33357,0,6,/Courier /Helvetica /Helvetica-Bold /Symbol /Times-Italic /Times-Roman
+fop,basic_readme.pdf,10,30842,0,6,/Courier /Helvetica /Helvetica-Bold /Symbol /Times-Italic /Times-Roman
+fop,basic_simple.pdf,1,5702,0,1,/Helvetica
+fop,basic_table.pdf,7,11340,0,1,/Helvetica
+fop,basic_tableunits.pdf,2,8187,0,1,/Helvetica
+fop,basic_textdeko.pdf,1,6983,0,3,/Courier /Helvetica /Times-Roman
+fop,footnotes_columns.pdf,2,7547,0,2,/Helvetica /Helvetica-Bold
+fop,footnotes_simple.pdf,4,7887,0,2,/Helvetica /Helvetica-Bold
+fop,keeps_and_breaks_columnlevel1.pdf,6,14447,0,3,/Helvetica /Helvetica-Bold /Helvetica-Oblique
+fop,keeps_and_breaks_pagelevel1.pdf,3,8736,0,1,/Helvetica
+fop,keeps_and_breaks_pagelevel2.pdf,9,15337,0,3,/Helvetica /Helvetica-Bold /Helvetica-Oblique
+fop,keeps_and_breaks_pagelevel3.pdf,9,14962,0,2,/Helvetica /Helvetica-Oblique
+fop,keeps_and_breaks_pagelevel4.pdf,9,15880,0,2,/Helvetica /Helvetica-Oblique
+fop,markers_hide.pdf,6,9019,0,2,/Helvetica /Times-Roman
+fop,pagination_allregions.pdf,1,7164,0,2,/Helvetica /Times-Roman
+fop,pagination_basic2.pdf,1,6955,0,2,/Helvetica /Times-Roman
+fop,pagination_franklin_2pageseqs.pdf,18,39890,0,3,/Helvetica /Times-Italic /Times-Roman
+fop,pagination_franklin_alt.pdf,17,39906,0,3,/Helvetica /Times-Italic /Times-Roman
+fop,pagination_franklin_rep.pdf,17,39904,0,3,/Helvetica /Times-Italic /Times-Roman
+fop,region_body_simplecol.pdf,1,5894,0,1,/Helvetica
+fop,region_body_simplecol2.pdf,2,7896,0,1,/Helvetica
+fop,region_body_simplecol3.pdf,2,6864,0,1,/Helvetica
+fop,region_body_simplecol4.pdf,2,7458,0,1,/Helvetica
+fop,svg_embedding.pdf,2,50379,0,2,/Helvetica /Helvetica-Bold
+fop,tables_background.pdf,2,9861,0,1,/Helvetica
+fop,tables_borders.pdf,4,13893,0,1,/Helvetica
+fop,tables_break.pdf,6,9126,0,1,/Helvetica
+fop,tables_headfoot.pdf,4,10280,0,2,/Helvetica /Helvetica-Bold
+fop,tables_keep.pdf,4,8124,0,1,/Helvetica
+fop,tables_omit.pdf,5,9522,0,2,/Helvetica /Helvetica-Bold
+fop,tables_space.pdf,1,7168,0,1,/Helvetica
 fop-sysfonts,advanced_barcode.pdf,2,82304,4,0,Arial-BoldMT* ArialMT* CourierNewPSMT* TimesNewRomanPSMT*
 fop-sysfonts,advanced_bleed-and-crop-marks.pdf,1,43295,2,0,Arial-BoldMT* ArialMT*
 fop-sysfonts,advanced_giro.pdf,2,61035,2,0,Arial-BoldMT* ArialMT*

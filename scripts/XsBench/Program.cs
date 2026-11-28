@@ -7,6 +7,7 @@
 // round time is the wall time of the whole list (throughput).
 // Environment: XP_LICENSE_KEY (licence key; none = evaluation mode with watermark), XS_FONTS (font folder, default C:\Windows\Fonts).
 using System.Diagnostics;
+using System.Runtime;
 using System.Globalization;
 using Facturely.XmlServer;
 
@@ -31,7 +32,7 @@ class XsBench
             Timeout = TimeSpan.FromMinutes(5),
         });
         init.Stop();
-        Console.WriteLine($"runtime {Environment.Version}, x64={Environment.Is64BitProcess}, cores={Environment.ProcessorCount}, evaluation={service.Evaluation}, edition={service.Edition}, init ms {init.Elapsed.TotalMilliseconds:F1}");
+        Console.WriteLine($"runtime {Environment.Version}, x64={Environment.Is64BitProcess}, cores={Environment.ProcessorCount}, evaluation={service.Evaluation}, edition={service.Edition}, init ms {init.Elapsed.TotalMilliseconds:F1}, serverGC={GCSettings.IsServerGC}, DOTNET_GCDynamicAdaptationMode={Environment.GetEnvironmentVariable("DOTNET_GCDynamicAdaptationMode") ?? "-"}");
         ConvertOptions options = new ConvertOptions { Format = "pdf", Trust = TemplateTrust.BuiltIn };
 
         using StreamWriter csv = new StreamWriter(a[4], false);
