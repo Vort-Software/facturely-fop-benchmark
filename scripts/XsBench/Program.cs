@@ -5,7 +5,7 @@
 // the User sandbox only allows files inside the resources folder).
 // parallel=1: files one after another, the time of each file is recorded. parallel=N: N conversions at a time over the list; the
 // round time is the wall time of the whole list (throughput).
-// Environment: XP_LICENSE_KEY (licence key; none = evaluation mode with watermark), XS_FONTS (font folder, default C:\Windows\Fonts).
+// Environment: XP_LICENSE_KEY (licence key; none = evaluation mode: page images of the first 3 pages, timings not comparable), XS_FONTS (font folder, default C:\Windows\Fonts).
 using System.Diagnostics;
 using System.Runtime;
 using System.Globalization;

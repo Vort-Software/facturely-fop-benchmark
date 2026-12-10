@@ -247,14 +247,15 @@ What changed:
   engine took to produce its own output from the same input.
 * One machine, Windows only. FOP and .NET were not tuned beyond the defaults and the GC setting described above. FOP's
   JIT keeps improving for a few more rounds, and a longer warm-up would help FOP a little.
-* 1.0.1-rc.5 is a release candidate. The numbers apply to that package. A later 1.0.1 build with engine changes needs a
-  re-run.
+* 1.0.1-rc.5 is a release candidate. The numbers apply to that package. The final 1.0.1 (on nuget.org since 2026-12-09) has
+  engine changes and has not been re-measured yet.
 
 ## How to reproduce
 
 Requirements: Windows, a Java 21 runtime, a JDK to compile `FopBench.java` (`--release 8`), the .NET 10 SDK with the
-.NET 8 and .NET 10 runtimes, Python 3 with pypdf, and the Facturely.XmlServer package (`lib\net8.0`, `lib\net10.0`) with a
-licence key (without one the output carries an evaluation watermark).
+.NET 8 and .NET 10 runtimes, Python 3 with pypdf, and the Facturely.XmlServer package (`lib\net8.0`, `lib\net10.0`; on nuget.org:
+`dotnet add package Facturely.XmlServer`) with a licence key. Without a key the timings are not comparable: since 1.0.1 a
+conversion in evaluation mode produces page images of the first 3 pages only.
 
 ```powershell
 # 1. FOP 2.10: download fop-2.10-bin.zip + .sha512 from https://archive.apache.org/dist/xmlgraphics/fop/binaries/ , check, unpack
