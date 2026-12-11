@@ -107,8 +107,8 @@ fop-sysfonts,tables_omit.pdf,5,45909,2,0,Arial-BoldMT* ArialMT*
 fop-sysfonts,tables_space.pdf,1,29816,1,0,ArialMT*
 xmlserver,advanced_barcode.pdf,2,77093,3,0,Arial-BoldMT* ArialMT* CourierNewPSMT*
 xmlserver,advanced_bleed-and-crop-marks.pdf,1,49164,2,0,Arial-BoldMT* ArialMT*
-xmlserver,advanced_giro.pdf,2,66882,2,0,Arial-BoldMT* ArialMT*
-xmlserver,advanced_rounded-corners.pdf,3,74319,3,0,Arial-BoldMT* Arial-ItalicMT* ArialMT*
+xmlserver,advanced_giro.pdf,2,66847,2,0,Arial-BoldMT* ArialMT*
+xmlserver,advanced_rounded-corners.pdf,3,74343,3,0,Arial-BoldMT* Arial-ItalicMT* ArialMT*
 xmlserver,basic_alignment.pdf,1,55209,2,0,Arial-BoldMT* ArialMT*
 xmlserver,basic_blockcontainer.pdf,2,53330,2,0,Arial-BoldMT* ArialMT*
 xmlserver,basic_border.pdf,1,59504,2,0,Arial-BoldMT* ArialMT*
@@ -118,7 +118,7 @@ xmlserver,basic_corresprop.pdf,2,76741,3,0,ArialMT* TimesNewRomanPS-BoldMT* Time
 xmlserver,basic_extensive.pdf,5,83437,2,0,ArialMT* CourierNewPSMT*
 xmlserver,basic_fonts.pdf,1,302210,9,0,ArialMT* Calibri* Cambria* CourierNewPSMT* MS-Gothic* MalgunGothic* SegoeUISymbol* SymbolMT* TimesNewRomanPSMT*
 xmlserver,basic_hyphen.pdf,5,122010,3,0,Arial-BoldMT* Arial-ItalicMT* ArialMT*
-xmlserver,basic_images.pdf,4,131048,2,0,TimesNewRomanPS-BoldMT* TimesNewRomanPSMT*
+xmlserver,basic_images.pdf,4,131057,2,0,TimesNewRomanPS-BoldMT* TimesNewRomanPSMT*
 xmlserver,basic_inhprop.pdf,1,92900,4,0,Arial-BoldMT* Arial-ItalicMT* ArialMT* TimesNewRomanPSMT*
 xmlserver,basic_instream.pdf,1,59800,1,0,ArialMT*
 xmlserver,basic_leader.pdf,3,102470,3,0,Arial-BoldMT* Arial-ItalicMT* ArialMT*
@@ -150,7 +150,7 @@ xmlserver,region_body_simplecol.pdf,1,37572,1,0,ArialMT*
 xmlserver,region_body_simplecol2.pdf,2,44152,1,0,ArialMT*
 xmlserver,region_body_simplecol3.pdf,2,40056,1,0,ArialMT*
 xmlserver,region_body_simplecol4.pdf,2,40379,1,0,ArialMT*
-xmlserver,svg_embedding.pdf,2,106059,2,0,Arial-BoldMT* ArialMT*
+xmlserver,svg_embedding.pdf,2,106057,2,0,Arial-BoldMT* ArialMT*
 xmlserver,tables_background.pdf,2,31117,1,0,ArialMT*
 xmlserver,tables_borders.pdf,3,43727,1,0,ArialMT*
 xmlserver,tables_break.pdf,6,33644,1,0,ArialMT*

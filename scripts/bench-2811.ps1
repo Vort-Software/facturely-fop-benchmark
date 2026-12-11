@@ -1,4 +1,4 @@
-# Re-measurement of 2026-11-28: Facturely.XmlServer 1.0.1-rc.5 (released package) vs Apache FOP 2.10 on a quiet machine.
+# Quiet-machine runs of 2026-11-28 (Facturely.XmlServer 1.0.1-rc.5) and 2026-12-11 (1.0.1 from nuget.org) vs Apache FOP 2.10.
 # Warm in-process (XsBench / FopBench, 1 warm-up + $Rounds rounds) and cold CLI (one process per file), $Reps repetitions,
 # interleaved: rep 1 of every scenario, then rep 2, ... Before every block the machine must be quiet (Assert-Quiet).
 #   XmlServer GC modes: wks = workstation GC (console default); srv = server GC + DATAS (DOTNET_gcServer=1,

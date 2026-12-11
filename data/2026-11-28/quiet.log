@@ -1,0 +1,13 @@
+﻿2026-11-28 01:58:51  QUIET  warm rep1 p1                 cpu avg 2.4% max 8.9% over 30 s; heavy processes: none
+2026-11-28 02:01:00  QUIET  warm rep1 p4                 cpu avg 2.5% max 9.5% over 30 s; heavy processes: none
+2026-11-28 02:02:25  QUIET  warm rep1 p8                 cpu avg 2.7% max 7.2% over 30 s; heavy processes: none
+2026-11-28 02:03:47  QUIET  warm rep2 p1                 cpu avg 2.9% max 13.0% over 30 s; heavy processes: none
+2026-11-28 02:05:55  QUIET  warm rep2 p4                 cpu avg 2.7% max 7.9% over 30 s; heavy processes: none
+2026-11-28 02:07:19  QUIET  warm rep2 p8                 cpu avg 2.7% max 10.2% over 30 s; heavy processes: none
+2026-11-28 02:08:41  QUIET  warm rep3 p1                 cpu avg 2.0% max 6.4% over 30 s; heavy processes: none
+2026-11-28 02:10:49  QUIET  warm rep3 p4                 cpu avg 2.2% max 13.0% over 30 s; heavy processes: none
+2026-11-28 02:12:14  QUIET  warm rep3 p8                 cpu avg 2.7% max 9.1% over 30 s; heavy processes: none
+2026-11-28 02:13:36  QUIET  cold rep1                    cpu avg 2.6% max 10.4% over 30 s; heavy processes: none
+2026-11-28 02:17:51  QUIET  cold rep2                    cpu avg 2.2% max 7.1% over 30 s; heavy processes: none
+2026-11-28 02:22:05  QUIET  cold rep3                    cpu avg 2.1% max 5.9% over 30 s; heavy processes: none
+2026-11-28 02:25:48  ALL DONE

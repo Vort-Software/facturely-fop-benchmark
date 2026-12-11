@@ -1,13 +1,16 @@
 """Tables for the 2026-11-28 re-measurement (bench-2811.ps1).
-usage: python -I analyze-2811.py <results folder>
+usage: python -I analyze-2811.py <results folder> [<XmlServer version label, default 1.0.1> [<tables file name, default tables.md>]]
+(the 2026-11-28 run: label 1.0.1-rc.5, tables-2811.md; the 2026-12-11 run: label 1.0.1, tables-1012.md)
 Warm: per run the median wall time of rounds 6-10 (sequential) or 11-15 (parallel; the server GC and FOP still speed up
 until about round 10); per scenario the median of the runs and the min-max of the runs. Cold: per file the median of the
 repetitions, sum over the 53 files; spread = min-max of the per-repetition sums.
-Writes tables-2811.md and results.csv (every timing row, columns engine,mode,round,file,ms,ok,rep,cpuload)."""
+Writes the tables file and results.csv (every timing row, columns engine,mode,round,file,ms,ok,rep,cpuload)."""
 import csv, glob, os, re, statistics as st, sys
 from pypdf import PdfReader
 
 R = sys.argv[1]
+VER = sys.argv[2] if len(sys.argv) > 2 else "1.0.1"
+TABLES = sys.argv[3] if len(sys.argv) > 3 else "tables.md"
 rows_out = []
 warm = {}   # (series, par) -> list of (rep, median, walls)
 perfile = {}  # series (p1) -> file -> list of per-run medians
@@ -41,8 +44,8 @@ def pages(d):
 
 order = ["fop", "fop-sysfonts", "xs-net8-wks", "xs-net10-wks", "xs-net8-srv", "xs-net10-srv"]
 name = {"fop": "FOP 2.10 default (base-14, not embedded)", "fop-sysfonts": "FOP 2.10 sys-fonts (embedded TrueType)",
-        "xs-net8-wks": "XmlServer 1.0.1-rc.5 net8, workstation GC", "xs-net10-wks": "XmlServer 1.0.1-rc.5 net10, workstation GC",
-        "xs-net8-srv": "XmlServer 1.0.1-rc.5 net8, server GC + DATAS", "xs-net10-srv": "XmlServer 1.0.1-rc.5 net10, server GC + DATAS",
+        "xs-net8-wks": f"XmlServer {VER} net8, workstation GC", "xs-net10-wks": f"XmlServer {VER} net10, workstation GC",
+        "xs-net8-srv": f"XmlServer {VER} net8, server GC + DATAS", "xs-net10-srv": f"XmlServer {VER} net10, server GC + DATAS",
         "xs-net10-srv-cold": "", "xp": "Facturely engine CLI XP.exe (.NET Framework 4.8.1 x86, same commit)"}
 out = []
 pars = sorted({p for _, p in warm})
@@ -118,5 +121,5 @@ with open(os.path.join(R, "results.csv"), "w", newline="") as fh:
     w = csv.writer(fh)
     w.writerow(["engine", "mode", "round", "file", "ms", "ok", "rep", "cpuload"])
     w.writerows(rows_out)
-open(os.path.join(R, "tables-2811.md"), "w", encoding="utf-8").write("\n".join(out) + "\n")
+open(os.path.join(R, TABLES), "w", encoding="utf-8").write("\n".join(out) + "\n")
 print("\n".join(l for l in out if not l.startswith("| advanced") and not l.startswith("| basic") and not re.match(r"\| [a-z_]+/", l)))
