@@ -285,3 +285,10 @@ python scripts\compare-noid.py C:\bench\r1012\warm\out-xs-net8-wks-p1 C:\bench\r
   2026-11-28 it also prints the GC mode), `FopBench.java`, `fop-sysfonts.xconf`, `common.ps1`, `compare-noid.py`,
   `pdfinfo.py`, `make-list.ps1`, `build.ps1`, `get-fop.ps1`, and the scripts of the 2026-11-24 runs (`cold.ps1`,
   `run-all.ps1`, `run-xs.ps1`, `analyze.py`).
+
+## Further reading
+
+- [Moving from Apache FOP to .NET: what changes in the PDF](https://dev.to/facturely_team/moving-from-apache-fop-to-net-what-changes-in-the-pdf-591k): speed is one part of a move from FOP; this article
+  covers the rest (defaults, page count, tables, fonts, `fox:` extensions, XSLT 2.0 / 3.0) and when to stay with FOP.
+- [facturely-skills](https://github.com/Vort-Software/facturely-skills): a Claude Code skill and plain scripts that scan a FOP
+  project and compare its PDFs with Facturely output.
